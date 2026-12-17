@@ -1,1 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibrahim Web Solutions | Web Design & Development in Moshi, Tanzania</title>
+<meta name="description" content="Ibrahim Web Solutions builds fast, modern websites, web apps, online shops and SEO for businesses in Moshi, Kilimanjaro and across Tanzania.">
+<meta name="keywords" content="web developer Moshi, web design Tanzania, website development Kilimanjaro, SEO Tanzania, e-commerce Tanzania">
+<meta property="og:title" content="Ibrahim Web Solutions – Web Developer in Moshi">
+<meta property="og:description" content="Websites, web apps, online shops and SEO that bring customers to your business.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Ibrahim Web Solutions","description":"Web design, web development, e-commerce and SEO services.","areaServed":"Tanzania","address":{"@type":"PostalAddress","addressLocality":"Moshi","addressRegion":"Kilimanjaro","addressCountry":"TZ"},"telephone":"+255700000000"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a1a2f;--ink2:#12294a;--snow:#f5f8fb;--sun:#ffb020;--teal:#12b5a6;--mut:#8da2bd;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'DM Sans',sans-serif;background:var(--ink);color:var(--snow);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{width:min(1120px,92%);margin:auto}
+section{padding:96px 0}
+.light{background:var(--snow);color:var(--ink)}
+.light .sub{color:#4b5d75}
+h2{font-size:clamp(2rem,4.5vw,3.1rem);margin-bottom:14px}
+.sub{color:var(--mut);max-width:560px;margin-bottom:48px}
+.btn{display:inline-block;padding:14px 28px;border-radius:50px;font-weight:700;border:2px solid transparent;cursor:pointer;font:700 1rem 'DM Sans',sans-serif;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.p{background:var(--sun);color:var(--ink);box-shadow:0 8px 24px rgba(255,176,32,.35)}
+.btn.g{border-color:rgba(255,255,255,.3);color:var(--snow)}
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
+header.s{background:rgba(10,26,47,.92);backdrop-filter:blur(12px);box-shadow:0 2px 20px rgba(0,0,0,.3)}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font:800 1.3rem 'Bricolage Grotesque';display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--sun),var(--teal));display:grid;place-items:center;color:var(--ink);font-style:normal;font-size:1rem}
+.links{display:flex;gap:30px;align-items:center;list-style:none}
+.links a:not(.btn){font-weight:500;opacity:.85;position:relative}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--sun);transition:.3s}
+.links a:not(.btn):hover::after{width:100%}
+.links .btn{padding:10px 22px}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;padding:120px 0 200px;background:radial-gradient(ellipse at 75% 30%,#1c3d6e 0%,var(--ink) 65%);overflow:hidden}
+.hero .wrap{position:relative;z-index:2}
+.badge{display:inline-flex;gap:8px;align-items:center;padding:7px 16px;border:1px solid rgba(255,255,255,.2);border-radius:50px;font-size:.9rem;margin-bottom:24px;background:rgba(255,255,255,.05)}
+.badge b{width:8px;height:8px;border-radius:50%;background:var(--teal);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(18,181,166,0);transform:scale(1.2)}0%{box-shadow:0 0 0 0 rgba(18,181,166,.6)}}
+.hero h1{font-size:clamp(2.6rem,7vw,5.2rem);max-width:780px;margin-bottom:22px}
+.hero p{font-size:1.15rem;color:#c3d1e4;max-width:540px;margin-bottom:34px}
+.type{color:var(--sun);border-right:3px solid var(--sun);padding-right:4px;animation:blink .8s step-end infinite}
+@keyframes blink{50%{border-color:transparent}}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero>*{animation:rise 1s both}
+.sun{position:absolute;right:12%;bottom:120px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#ffd36b,var(--sun) 60%,#ff7a18);box-shadow:0 0 120px 50px rgba(255,150,30,.35);animation:sunrise 3.5s cubic-bezier(.2,.8,.2,1) both,float 6s 3.5s ease-in-out infinite}
+@keyframes sunrise{from{transform:translateY(260px);opacity:0}}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+.mtn{position:absolute;bottom:-2px;left:0;width:100%;height:auto;z-index:1}
+.code{position:absolute;right:6%;top:24%;z-index:2;background:rgba(10,26,47,.7);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:16px 20px;font:.85rem/1.7 ui-monospace,Menlo,monospace;color:#9fe7df;animation:float 5s ease-in-out infinite}
+.code span{color:var(--sun)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:-70px;position:relative;z-index:5}
+.stat{background:#fff;color:var(--ink);padding:26px;border-radius:var(--r);box-shadow:0 20px 50px rgba(10,26,47,.25);text-align:center}
+.stat b{display:block;font:800 2.4rem 'Bricolage Grotesque';color:var(--ink2)}
+.stat small{color:#4b5d75}
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:var(--ink2);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:32px;transition:.35s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,176,32,.14),transparent 60%);opacity:0;transition:.35s}
+.card:hover{transform:translateY(-8px);border-color:var(--sun)}
+.card:hover::before{opacity:1}
+.ico{width:54px;height:54px;border-radius:14px;background:rgba(18,181,166,.15);display:grid;place-items:center;font-size:1.6rem;margin-bottom:18px;position:relative}
+.card h3{font-size:1.3rem;margin-bottom:8px;position:relative}
+.card p{color:#b4c4da;font-size:.97rem;position:relative}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.panel{background:linear-gradient(145deg,var(--ink),var(--ink2));border-radius:28px;padding:36px;color:var(--snow);box-shadow:0 30px 60px rgba(10,26,47,.3)}
+.bar{margin:16px 0}
+.bar div{display:flex;justify-content:space-between;font-size:.92rem;margin-bottom:6px}
+.bar i{display:block;height:8px;border-radius:8px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--teal),var(--sun));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.on .bar i::after{width:var(--w)}
+.ticks{list-style:none;margin-top:22px}
+.ticks li{padding-left:30px;position:relative;margin:10px 0}
+.ticks li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{border-top:3px solid var(--teal);padding-top:20px;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sun);color:var(--ink);font-weight:800;margin-bottom:14px}
+.step p{color:var(--mut);font-size:.95rem}
+/* portfolio */
+.work{border-radius:var(--r);overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 14px 40px rgba(10,26,47,.12);transition:.35s}
+.work:hover{transform:translateY(-8px) rotate(-.6deg)}
+.shot{height:180px;position:relative;display:flex;align-items:flex-end;padding:16px}
+.shot::before{content:"";position:absolute;left:16px;right:16px;top:16px;height:10px;border-radius:5px;background:rgba(255,255,255,.55);box-shadow:0 22px 0 -2px rgba(255,255,255,.35),0 44px 0 -2px rgba(255,255,255,.25)}
+.shot span{background:rgba(10,26,47,.8);color:#fff;padding:4px 12px;border-radius:20px;font-size:.8rem;position:relative}
+.work div.t{padding:20px 22px}
+.work h3{font-size:1.15rem}
+.work p{color:#4b5d75;font-size:.92rem}
+/* pricing */
+.price{background:var(--ink2);border-radius:var(--r);padding:34px;border:1px solid rgba(255,255,255,.08);position:relative}
+.price.hot{border:2px solid var(--sun);transform:scale(1.04)}
+.price.hot em{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--sun);color:var(--ink);padding:3px 16px;border-radius:20px;font-style:normal;font-weight:700;font-size:.85rem}
+.price b{display:block;font:800 2rem 'Bricolage Grotesque';margin:8px 0 14px}
+.price .btn{margin-top:20px;width:100%;text-align:center}
+/* testimonials */
+.quote{background:#fff;border-radius:var(--r);padding:28px;box-shadow:0 10px 30px rgba(10,26,47,.08)}
+.quote p{font-size:1.02rem;margin-bottom:16px}
+.quote b{display:block}
+.quote small{color:#4b5d75}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:50px}
+.info p{margin:14px 0;color:#c3d1e4}
+.info strong{color:var(--sun);display:block}
+form{background:var(--ink2);padding:34px;border-radius:24px;display:grid;gap:14px}
+input,select,textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;font:1rem 'DM Sans',sans-serif}
+select option{color:#000}
+label{font-size:.9rem;color:var(--mut)}
+#ok{display:none;color:var(--teal);font-weight:700}
+footer{border-top:1px solid rgba(255,255,255,.1);padding:34px 0;text-align:center;color:var(--mut);font-size:.92rem}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:1.7rem;box-shadow:0 8px 24px rgba(0,0,0,.35);animation:pulse 2.2s infinite}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media(max-width:860px){
+.burger{display:block}
+.links{position:fixed;inset:72px 0 auto;flex-direction:column;background:var(--ink);padding:26px;gap:22px;transform:translateY(-130%);transition:.4s;box-shadow:0 20px 30px rgba(0,0,0,.4)}
+.links.open{transform:none}
+.stats,.steps{grid-template-columns:1fr 1fr}
+.about,.contact{grid-template-columns:1fr}
+.code{display:none}.sun{width:120px;height:120px;right:6%}
+.price.hot{transform:none}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="hd">
+<div class="wrap"><nav>
+<a href="#home" class="logo"><i>IW</i>Ibrahim Web Solutions</a>
+<button class="burger" id="bg" aria-label="Open menu">☰</button>
+<ul class="links" id="lk">
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#process">Process</a></li>
+<li><a href="#work">Portfolio</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#contact" class="btn p">Get a quote</a></li>
+</ul></nav></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="sun" aria-hidden="true"></div>
+<div class="code" aria-hidden="true">&lt;<span>site</span> status="live"&gt;<br>&nbsp;&nbsp;speed: <span>98/100</span><br>&nbsp;&nbsp;mobile: <span>ready</span><br>&lt;/<span>site</span>&gt;</div>
+<div class="wrap">
+<div class="badge"><b></b>Web developer based in Moshi, Kilimanjaro</div>
+<h1>We build websites that <span class="type" id="tp"></span></h1>
+<p>Ibrahim Web Solutions designs and develops fast, beautiful websites, web apps and online shops for businesses in Moshi and across Tanzania.</p>
+<div class="cta"><a href="#contact" class="btn p">Start your project</a><a href="#work" class="btn g">See our work</a></div>
+</div>
+<svg class="mtn" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path fill="#1b3a66" d="M0 220V150L180 90l140 60 160-70 200 90 220-110 200 100 160-60 180 70v100z"/><path fill="#f5f8fb" d="M0 220V185l200-40 180 30 240-50 220 55 220-40 180 35v85z"/></svg>
+</section>
+
+<div class="light" style="padding:0 0 90px"><div class="wrap stats">
+<div class="stat"><b data-n="120">0</b><small>Websites delivered</small></div>
+<div class="stat"><b data-n="85">0</b><small>Happy clients</small></div>
+<div class="stat"><b data-n="5">0</b><small>Years of experience</small></div>
+<div class="stat"><b data-n="24">0</b><small>Hour reply time</small></div>
+</div></div>
+
+<section id="services" style="background:var(--ink)">
+<div class="wrap">
+<h2 class="rv">Everything your business needs online</h2>
+<p class="sub rv">From your first page to a full online shop, we handle design, code, hosting and growth in one place.</p>
+<div class="grid">
+<div class="card rv"><div class="ico">🎨</div><h3>Website design</h3><p>Modern, mobile-first layouts that match your brand and turn visitors into customers.</p></div>
+<div class="card rv"><div class="ico">💻</div><h3>Web development</h3><p>Fast, secure websites and custom web apps built with clean, modern code.</p></div>
+<div class="card rv"><div class="ico">🛒</div><h3>Online shops</h3><p>Sell products with M-Pesa, Tigo Pesa, Airtel Money and card payments built in.</p></div>
+<div class="card rv"><div class="ico">🔍</div><h3>SEO and Google ranking</h3><p>Get found on Google when people in Moshi and Tanzania search for what you offer.</p></div>
+<div class="card rv"><div class="ico">🔧</div><h3>Maintenance and support</h3><p>Updates, backups, security fixes and quick help whenever something breaks.</p></div>
+<div class="card rv"><div class="ico">🌐</div><h3>Domains and hosting</h3><p>We register your domain, set up business email and host your site reliably.</p></div>
+</div></div></section>
+
+<section class="light" id="about">
+<div class="wrap about" id="ab">
+<div class="rv">
+<h2>A local developer who understands your business</h2>
+<p class="sub" style="margin-bottom:10px">I'm Ibrahim, a web developer in Moshi. I help shops, hotels, schools, safari companies and start-ups look professional online and win more customers.</p>
+<ul class="ticks"><li>Clear prices with no hidden fees</li><li>Websites that load fast on mobile data</li><li>Swahili and English content support</li><li>Direct contact with the developer, not a call centre</li></ul>
+</div>
+<div class="panel rv">
+<h3 style="margin-bottom:10px">Skills</h3>
+<div class="bar"><div><span>HTML, CSS and JavaScript</span><span>95%</span></div><i style="--w:95%"></i></div>
+<div class="bar"><div><span>UI and UX design</span><span>90%</span></div><i style="--w:90%"></i></div>
+<div class="bar"><div><span>WordPress and e-commerce</span><span>92%</span></div><i style="--w:92%"></i></div>
+<div class="bar"><div><span>SEO and speed optimization</span><span>88%</span></div><i style="--w:88%"></i></div>
+</div></div></section>
+
+<section id="process">
+<div class="wrap">
+<h2 class="rv">How we work</h2>
+<p class="sub rv">A simple four-step process, so you always know what happens next.</p>
+<div class="steps">
+<div class="step rv"><h3>Discuss</h3><p>We learn about your business, customers and goals.</p></div>
+<div class="step rv"><h3>Design</h3><p>You review a clear design before any code is written.</p></div>
+<div class="step rv"><h3>Build</h3><p>We develop, test and optimize on every device.</p></div>
+<div class="step rv"><h3>Launch</h3><p>Your site goes live, and we stay on hand for support.</p></div>
+</div></div></section>
+
+<section class="light" id="work">
+<div class="wrap">
+<h2 class="rv">Recent projects</h2>
+<p class="sub rv">A selection of sites built for local and regional businesses. Replace these with your own screenshots.</p>
+<div class="grid">
+<div class="work rv"><div class="shot" style="background:linear-gradient(135deg,#0f766e,#12b5a6)"><span>Tourism</span></div><div class="t"><h3>Kilimanjaro Safari Co.</h3><p>Booking website with tour packages and inquiry forms.</p></div></div>
+<div class="work rv"><div class="shot" style="background:linear-gradient(135deg,#b45309,#ffb020)"><span>E-commerce</span></div><div class="t"><h3>Moshi Fresh Market</h3><p>Online store with mobile money checkout.</p></div></div>
+<div class="work rv"><div class="shot" style="background:linear-gradient(135deg,#1e3a8a,#3b82f6)"><span>Education</span></div><div class="t"><h3>Bright Future School</h3><p>School portal with news, results and admissions.</p></div></div>
+</div></div></section>
+
+<section id="pricing">
+<div class="wrap">
+<h2 class="rv">Simple, fair pricing</h2>
+<p class="sub rv">Starting prices. Every project gets a custom quote after we talk.</p>
+<div class="grid">
+<div class="price rv"><h3>Starter</h3><b>TZS 300,000+</b><p>One-page website, mobile ready, contact form, basic SEO.</p><a href="#contact" class="btn g">Choose Starter</a></div>
+<div class="price hot rv"><em>Most popular</em><h3>Business</h3><b>TZS 800,000+</b><p>Up to 8 pages, custom design, blog, Google Maps, speed and SEO setup.</p><a href="#contact" class="btn p">Choose Business</a></div>
+<div class="price rv"><h3>Online shop</h3><b>TZS 1,800,000+</b><p>Full store with products, mobile money payments and order management.</p><a href="#contact" class="btn g">Choose Online shop</a></div>
+</div></div></section>
+
+<section class="light">
+<div class="wrap">
+<h2 class="rv">What clients say</h2>
+<p class="sub rv" style="margin-bottom:36px">Sample reviews. Replace them with real feedback from your clients.</p>
+<div class="grid">
+<div class="quote rv"><p>"Our bookings doubled in two months. The site is fast and looks great on phones."</p><b>Amina S.</b><small>Tour operator, Moshi</small></div>
+<div class="quote rv"><p>"Ibrahim explained everything clearly and delivered on time. Highly recommended."</p><b>David M.</b><small>Shop owner, Arusha</small></div>
+<div class="quote rv"><p>"Professional, honest and always available when we need support."</p><b>Grace K.</b><small>School administrator</small></div>
+</div></div></section>
+
+<section id="contact">
+<div class="wrap contact">
+<div class="info rv">
+<h2>Let's build your website</h2>
+<p>Tell us about your project and we will reply within 24 hours.</p>
+<p><strong>Location</strong>Moshi Town, Kilimanjaro, Tanzania</p>
+<p><strong>Phone / WhatsApp</strong><a href="tel:+255700000000">+255 700 000 000</a></p>
+<p><strong>Email</strong><a href="mailto:info@ibrahimwebsolutions.com">info@ibrahimwebsolutions.com</a></p>
+<p><strong>Hours</strong>Monday to Saturday, 8:00 to 18:00</p>
+</div>
+<form id="fm" class="rv">
+<label for="n">Your name</label><input id="n" required>
+<label for="p">Phone number</label><input id="p" type="tel" required>
+<label for="s">Service needed</label>
+<select id="s"><option>Website design</option><option>Web development</option><option>Online shop</option><option>SEO</option><option>Maintenance</option><option>Other</option></select>
+<label for="m">Project details</label><textarea id="m" rows="4" required></textarea>
+<button class="btn p" type="submit">Send on WhatsApp</button>
+<span id="ok">Opening WhatsApp with your message…</span>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Ibrahim Web Solutions. Web design and development in Moshi, Tanzania.</div></footer>
+<a class="wa" href="https://wa.me/255700000000" aria-label="Chat on WhatsApp">💬</a>
+
+<script>
+const $=s=>document.querySelector(s);
+$('#yr').textContent=new Date().getFullYear();
+addEventListener('scroll',()=>$('#hd').classList.toggle('s',scrollY>40));
+$('#bg').onclick=()=>$('#lk').classList.toggle('open');
+document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>$('#lk').classList.remove('open'));
+/* typing effect */
+const w=['attract customers','load fast','rank on Google','grow your business'];let i=0,j=0,d=false;
+(function t(){const e=$('#tp'),x=w[i];e.textContent=x.slice(0,j);
+if(!d&&j++==x.length){d=true;return setTimeout(t,1600)}
+if(d&&j--==0){d=false;i=(i+1)%w.length}
+setTimeout(t,d?40:80)})();
+/* reveal, counters, skill bars */
+const cnt=el=>{const n=+el.dataset.n;let c=0;const s=Math.ceil(n/50);const k=setInterval(()=>{c=Math.min(n,c+s);el.textContent=c+(n>=85&&n!=120?'':'+');if(c>=n)clearInterval(k)},30)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');if(e.target.dataset.n)cnt(e.target);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,[data-n],#ab').forEach(e=>io.observe(e));
+/* contact form to WhatsApp */
+$('#fm').onsubmit=e=>{e.preventDefault();
+const m=`Hello Ibrahim Web Solutions,%0AName: ${$('#n').value}%0APhone: ${$('#p').value}%0AService: ${$('#s').value}%0ADetails: ${$('#m').value}`;
+$('#ok').style.display='block';open('https://wa.me/255700000000?text='+m,'_blank')};
+</script>
+</body>
+</html>
 
